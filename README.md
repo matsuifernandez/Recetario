@@ -45,7 +45,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[COMPLETADO: Checkpoint 4 — Nota técnica en cursiva para la ficha completa de Focaccia sin gluten; deploy validado en Render].
+[PENDIENTE: cursiva aplicada a la información nutricional de todas las fichas completas; validar deploy en Render del commit `c02c28e3d8fc2bf134e969fb1f9f2e500c3c7c14`].
 
 ## Checkpoints
 
@@ -84,3 +84,5 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - 2026-12-14: Se restauró `index.html` al contenido exacto de la versión de aplicación del **Checkpoint 3 — Fotografía editorial gastronómica** (commit de referencia `a0893f5f58dca832ddb745d75f0a873663df017c`). Se conservan el modo claro/oscuro y las fotografías CC0; se revierten los cambios posteriores de identidad visual y tipografía. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy de restauración en Render].
 
 - 2026-12-14: Se validó en Render la restauración al Checkpoint 3 y el ajuste tipográfico de la ficha completa «Focaccia sin gluten». Se fijó **Checkpoint 4 — Nota técnica en cursiva** tras confirmar el deploy `bf72edd3281ffdaac5449a327310cac8ea83ffaa` como `live`; la actualización documental también quedó publicada en el deploy `5ec8cd17446ae7bf1c388f8062c261e986d77fc5`. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
+
+- 2026-12-14: Se aplicó letra cursiva únicamente al contenido de la información nutricional orientativa en las fichas completas de las cuatro recetas; el encabezado «Información nutricional orientativa» y el resto de la ficha conservan su estilo. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy `c02c28e3d8fc2bf134e969fb1f9f2e500c3c7c14` en Render].
