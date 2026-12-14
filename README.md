@@ -19,6 +19,7 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 
 ## Funcionalidades
 
+- Selector de tema claro/oscuro con preferencia guardada en el navegador y detección inicial del tema del sistema.
 - Filtros combinables por texto, categoría, tiempo máximo y dificultad.
 - Cuatro fichas completas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra.
 - Ingredientes, pasos, notas técnicas y estimaciones nutricionales.
@@ -42,3 +43,4 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 
 - 2026-12-14: Se confirmó Blueprint `Recetario` (rama `main`, archivo `render.yaml`, autoSync habilitado), sincronización `in_sync` y servicio `recetario-sin-gluten` con último despliegue `live`. URL pública: https://recetario-sin-gluten.onrender.com. No se modificó código de la aplicación; solo se actualizó este README para registrar el despliegue validado. Estado: [COMPLETADO].
 - 2026-12-14: Se fijó **Checkpoint 1 — Primera publicación operativa** tras verificar que el deploy del commit `395289590a5f606ecde0be2cc624dec918469bc7` terminó en estado `live`. Archivos modificados: `README.md`. Estado: [COMPLETADO].
+- 2026-12-14: Se agregó un selector claro/oscuro en la barra superior. El tema inicial sigue la preferencia del sistema salvo que exista una elección guardada; el cambio manual se conserva en el navegador y actualiza el color de la barra del navegador. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
