@@ -45,13 +45,14 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[COMPLETADO: restauración al Checkpoint 3 validada en Render; último ajuste de nota técnica en despliegue].
+[COMPLETADO: Checkpoint 4 — Nota técnica en cursiva para la ficha completa de Focaccia sin gluten; deploy validado en Render].
 
 ## Checkpoints
 
 - **Checkpoint 1 — Primera publicación operativa:** Blueprint conectado a GitHub, sincronización automática activa y servicio publicado en Render. Deploy validado como `live` para el commit `395289590a5f606ecde0be2cc624dec918469bc7`. Fecha: 2026-12-14.
 - **Checkpoint 2 — Modo claro y oscuro:** Selector de tema integrado en la barra superior, preferencia manual persistida en el navegador y detección inicial del tema del sistema. Implementación en `index.html` y documentación en `README.md`. Deploy validado como `live` para el commit `60fc3518db41957d24b99a089ff2ab3419a42a56`. Fecha: 2026-12-14.
 - **Checkpoint 3 — Fotografía editorial gastronómica:** Imágenes CC0 1.0 verificadas, sin texto visible en el fondo ni etiquetas superpuestas; encuadres más amplios y tratamiento visual más atractivo de estilo publicitario. Deploy validado como `live` para el commit `a0893f5f58dca832ddb745d75f0a873663df017c`. Fecha: 2026-12-14.
+- **Checkpoint 4 — Nota técnica de focaccia en cursiva:** En la ficha completa de «Focaccia sin gluten», solo el texto de la nota técnica usa letra cursiva; el título de la nota, la información nutricional y los controles mantienen letra normal. El resto de las recetas no cambia. Deploy validado como `live` para el commit de aplicación `bf72edd3281ffdaac5449a327310cac8ea83ffaa` y documentación `5ec8cd17446ae7bf1c388f8062c261e986d77fc5`. Fecha: 2026-12-14.
 
 ## Bitácora
 
@@ -82,4 +83,4 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 - 2026-12-14: Se restauró `index.html` al contenido exacto de la versión de aplicación del **Checkpoint 3 — Fotografía editorial gastronómica** (commit de referencia `a0893f5f58dca832ddb745d75f0a873663df017c`). Se conservan el modo claro/oscuro y las fotografías CC0; se revierten los cambios posteriores de identidad visual y tipografía. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy de restauración en Render].
 
-- 2026-12-14: Se validó en Render la restauración al Checkpoint 3. Se aplicó letra cursiva únicamente al texto de la nota técnica de la ficha completa «Focaccia sin gluten», manteniendo en letra normal el título de la nota, la información nutricional y los controles; las demás recetas no cambian. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar el nuevo ajuste tipográfico en Render].
+- 2026-12-14: Se validó en Render la restauración al Checkpoint 3 y el ajuste tipográfico de la ficha completa «Focaccia sin gluten». Se fijó **Checkpoint 4 — Nota técnica en cursiva** tras confirmar el deploy `bf72edd3281ffdaac5449a327310cac8ea83ffaa` como `live`; la actualización documental también quedó publicada en el deploy `5ec8cd17446ae7bf1c388f8062c261e986d77fc5`. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
