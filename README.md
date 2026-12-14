@@ -45,7 +45,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[PENDIENTE: validar el deploy de la versión en español del rediseño italiano vintage en Render].
+[PENDIENTE: validar el deploy con la traducción de los últimos textos italianos en Render].
 
 ## Checkpoints
 
@@ -74,3 +74,4 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - 2026-12-14: Se rediseñó la identidad visual como un antiguo recetario italiano de trattoria: paleta pergamino, oliva y terracota, tipografía serif, filetes dobles, detalles editoriales y textos evocativos. Se conservaron las recetas, filtros, modo claro/oscuro, fichas y fotografías CC0 1.0. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: deploy `cb65c0e938ede1c1bd9ec684231bf75590046e14` en proceso de validación].
 
 - 2026-12-14: Se ajustaron los textos de la identidad vintage para que toda la interfaz editorial quede en español, conservando la inspiración visual italiana. Se tradujeron marca, subtítulos y encabezados que aún estaban en italiano. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy en Render].
+- 2026-12-14: Se tradujeron los textos italianos residuales detectados en la sección de criterios y el pie de página; también se sustituyó el rótulo «DAL 1954» por «COCINA DE CASA» y se pasó al español el comentario editorial del código. Una búsqueda en `index.html` confirmó que ya no quedan las expresiones italianas detectadas. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy `adb4c13900c7c7af6bb77f79cf9aec9bc22636b0` en Render].
