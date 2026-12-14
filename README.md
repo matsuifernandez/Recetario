@@ -45,7 +45,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[PENDIENTE: validar el deploy con la tipografía cursiva aplicada a las recetas en Render].
+[PENDIENTE: validar el deploy con cursiva aplicada a todo el contenido de las fichas completas en Render].
 
 ## Checkpoints
 
@@ -77,3 +77,5 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - 2026-12-14: Se tradujeron los textos italianos residuales detectados en la sección de criterios y el pie de página; también se sustituyó el rótulo «DAL 1954» por «COCINA DE CASA» y se pasó al español el comentario editorial del código. Una búsqueda en `index.html` confirmó que ya no quedan las expresiones italianas detectadas. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy `adb4c13900c7c7af6bb77f79cf9aec9bc22636b0` en Render].
 
 - 2026-12-14: Se aplicó tipografía cursiva al contenido de las tarjetas de recetas y a los ingredientes, preparación, introducción y nota técnica de las fichas completas, conservando la legibilidad y la tipografía de los controles. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy `31ee6a4282dc7e15b703139d47105cec9ac9d696` en Render].
+
+- 2026-12-14: Se extendió la cursiva a todo el contenido de cada ficha completa de preparación, incluidos título, descripción, metadatos, ingredientes, pasos y notas; los botones de acción se mantienen en letra normal para facilitar su lectura. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy `9d4a4a8410d535198184afe211baf95d5f4cb63d` en Render].
