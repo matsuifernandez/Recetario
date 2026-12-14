@@ -32,4 +32,10 @@ En Render puedes crear el servicio desde **New > Blueprint** y conectar este rep
 
 ## Estado
 
-[COMPLETADO] Se creó y verificó la aplicación y su configuración de Render. No se ha creado ni desplegado todavía un servicio en la cuenta de Render.
+[COMPLETADO] Se creó y verificó la aplicación y su configuración de Render.
+
+[PENDIENTE: confirmar primera sincronización del Blueprint en Render] El usuario conectó Render con GitHub mediante Blueprint. La revisión de la cuenta no muestra servicios ni Blueprints con primera sincronización aprobada; Render excluye de la lista los Blueprints que aún esperan su primera aprobación. Falta identificar el Blueprint creado (ID o enlace de su página) y revisar su plan antes de autorizar la primera sincronización.
+
+## Bitácora
+
+- 2026-12-14: Se retomó el despliegue después de conectar Render con GitHub vía Blueprint. Se verificaron `README.md` y `render.yaml`; no se modificó código de la aplicación. Se consultó el workspace de Render y no aparecen servicios ni Blueprints ya aprobados. Estado: [PENDIENTE: revisar el Blueprint creado y su plan de primera sincronización].
