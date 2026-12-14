@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: recetario-sin-gluten
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
