@@ -49,6 +49,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Checkpoints
 
+- **Checkpoint 5 — Notas técnicas e información nutricional en cursiva:** En las fichas completas de las cuatro recetas, todo el contenido de las notas técnicas y de la información nutricional orientativa se muestra en cursiva; los encabezados y el resto de la ficha conservan su estilo. Deploy de aplicación `6e37078797dd322f7d257db8049b2203c4346b31` validado como `live` en Render. Fecha: 2026-12-14.
 - **Checkpoint 1 — Primera publicación operativa:** Blueprint conectado a GitHub, sincronización automática activa y servicio publicado en Render. Deploy validado como `live` para el commit `395289590a5f606ecde0be2cc624dec918469bc7`. Fecha: 2026-12-14.
 - **Checkpoint 2 — Modo claro y oscuro:** Selector de tema integrado en la barra superior, preferencia manual persistida en el navegador y detección inicial del tema del sistema. Implementación en `index.html` y documentación en `README.md`. Deploy validado como `live` para el commit `60fc3518db41957d24b99a089ff2ab3419a42a56`. Fecha: 2026-12-14.
 - **Checkpoint 3 — Fotografía editorial gastronómica:** Imágenes CC0 1.0 verificadas, sin texto visible en el fondo ni etiquetas superpuestas; encuadres más amplios y tratamiento visual más atractivo de estilo publicitario. Deploy validado como `live` para el commit `a0893f5f58dca832ddb745d75f0a873663df017c`. Fecha: 2026-12-14.
@@ -89,3 +90,5 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 
 - 2026-12-14: Se extendió la cursiva a todas las notas técnicas de las cuatro recetas y se mantuvo en toda la información nutricional orientativa. Solo el contenido de ambas notas queda en cursiva; sus encabezados, el resto de la ficha y los controles conservan su estilo. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy `6e37078797dd322f7d257db8049b2203c4346b31` en Render].
+
+- 2026-12-14: Se fijó **Checkpoint 5 — Notas técnicas e información nutricional en cursiva** con aprobación del usuario, tras validar el deploy de aplicación como `live`. Archivos modificados: `README.md`. Estado: [COMPLETADO].
