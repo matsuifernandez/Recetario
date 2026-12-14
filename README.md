@@ -20,16 +20,27 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 ## Funcionalidades
 
 - Selector de tema claro/oscuro con preferencia guardada en el navegador y detección inicial del tema del sistema.
-- Fotografías reales en las tarjetas de las cuatro recetas, con recorte adaptable y carga diferida.
+- Fotografías reales en las tarjetas de las cuatro recetas, verificadas bajo CC0 1.0 (dedicación al dominio público), con recorte adaptable y carga diferida.
 - Filtros combinables por texto, categoría, tiempo máximo y dificultad.
 - Cuatro fichas completas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra.
 - Ingredientes, pasos, notas técnicas y estimaciones nutricionales.
 - Copiar recetas e imprimir fichas.
 - Cinco apartados técnicos: harinas y almidones, hidratación, ligantes, fermentación/horno y seguridad alimentaria.
 
+## Licencias y procedencia de imágenes
+
+Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Universal Public Domain Dedication**, que las dedica al dominio público. Se verificó la licencia en la ficha individual de cada archivo de Wikimedia Commons:
+
+- **Focaccia:** Kurtkaiser, [Focaccia Bread.jpg](https://commons.wikimedia.org/wiki/File:Focaccia_Bread.jpg) — CC0 1.0.
+- **Pollo asado con papas:** Vauia Rex, [Chicken leg quarter 20260412 145303.jpg](https://commons.wikimedia.org/wiki/File:Chicken_leg_quarter_20260412_145303.jpg) — CC0 1.0.
+- **Ensalada:** Cepalorana, [Regularly take balanced diet.jpg](https://commons.wikimedia.org/wiki/File:Regularly_take_balanced_diet.jpg) — CC0 1.0.
+- **Bizcocho de chocolate:** Raysonho, [ChocolateCake.jpg](https://commons.wikimedia.org/wiki/File:ChocolateCake.jpg) — CC0 1.0.
+
+**Criterio para futuras incorporaciones:** utilizar únicamente material de dominio público o CC0 cuya ficha de licencia pueda verificarse. No asumir que una imagen es libre por estar publicada en internet ni confundir CC BY, CC BY-SA o licencias comerciales gratuitas con dominio público. Registrar siempre autor, fuente y licencia en este apartado. Los estilos, estructura, textos y componentes visuales propios del sitio son de elaboración original del proyecto.
+
 ## Archivos
 
-- `index.html`: aplicación completa responsive con estilos y lógica en el mismo archivo; incluye fotografías remotas de las recetas.
+- `index.html`: aplicación completa responsive con estilos y lógica en el mismo archivo; incluye fotografías CC0 alojadas en Wikimedia Commons.
 - `render.yaml`: configuración de despliegue como sitio estático en Render.
 
 ## Estado
@@ -42,6 +53,8 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 - **Checkpoint 2 — Modo claro y oscuro:** Selector de tema integrado en la barra superior, preferencia manual persistida en el navegador y detección inicial del tema del sistema. Implementación en `index.html` y documentación en `README.md`. Deploy validado como `live` para el commit `60fc3518db41957d24b99a089ff2ab3419a42a56`. Fecha: 2026-12-14.
 
 ## Bitácora
+
+- 2026-12-14: Se retiraron las cuatro imágenes de origen/licencia no documentados y se sustituyeron por fotografías de Wikimedia Commons con licencia CC0 1.0 verificada en sus fichas. Se documentaron autoría, fuente y criterio de licencias para futuras incorporaciones. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
 
 - 2026-12-14: Se incorporaron fotografías reales en las tarjetas de focaccia, pollo al limón, ensalada de quinoa y bizcochuelo. Las imágenes usan `object-fit: cover`, texto alternativo y carga diferida para adaptarse a móvil y escritorio. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
 
