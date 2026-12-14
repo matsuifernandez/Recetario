@@ -45,7 +45,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[COMPLETADO] Aplicación creada y publicada en Render. Blueprint sincronizado correctamente; servicio Static Site activo con último deploy en estado `live`.
+[PENDIENTE: validar el deploy del rediseño italiano vintage en Render]. El último deploy anterior permanece `live` mientras se publica el nuevo commit.
 
 ## Checkpoints
 
@@ -70,3 +70,5 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 - 2026-12-14: Se dio a las tarjetas un acabado editorial gastronómico más cercano a publicidad mediante mayor protagonismo de la fotografía, encuadres más amplios, ajuste moderado de saturación/contraste, transición sutil y mejor jerarquía tipográfica. Se corrigieron además los datos de autor y procedencia en los metadatos de focaccia, pollo y bizcocho para que correspondan con los archivos CC0 realmente usados. No se incorporaron imágenes con licencias distintas de CC0 ni se añadieron textos sobre las fotos. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
 - 2026-12-14: Se validó que el deploy de la mejora editorial finalizó correctamente en Render con estado `live` para el commit `a0893f5f58dca832ddb745d75f0a873663df017c`; el servicio sigue activo, en la rama `main`, con despliegue automático habilitado. Se resolvió el pendiente anterior y se fijó **Checkpoint 3 — Fotografía editorial gastronómica**. Archivos modificados en esta edición: `README.md`. Estado: [COMPLETADO].
+
+- 2026-12-14: Se rediseñó la identidad visual como un antiguo recetario italiano de trattoria: paleta pergamino, oliva y terracota, tipografía serif, filetes dobles, detalles editoriales y textos evocativos. Se conservaron las recetas, filtros, modo claro/oscuro, fichas y fotografías CC0 1.0. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: deploy `cb65c0e938ede1c1bd9ec684231bf75590046e14` en proceso de validación].
