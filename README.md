@@ -20,7 +20,7 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 ## Funcionalidades
 
 - Selector de tema claro/oscuro con preferencia guardada en el navegador y detección inicial del tema del sistema.
-- Fotografías gastronómicas de mayor impacto visual en las cuatro tarjetas, con licencia CC0 1.0 verificada, recorte adaptable, color realzado con moderación y carga diferida.
+- Fotografías gastronómicas CC0 1.0 verificadas, sin texto ni rótulos superpuestos sobre la imagen; recorte adaptable, color realzado con moderación y carga diferida.
 - Filtros combinables por texto, categoría, tiempo máximo y dificultad.
 - Cuatro fichas completas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra.
 - Ingredientes, pasos, notas técnicas y estimaciones nutricionales.
@@ -31,10 +31,10 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 
 Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Universal Public Domain Dedication**, que las dedica al dominio público. Se verificó la licencia en la ficha individual de cada archivo de Wikimedia Commons:
 
-- **Focaccia:** Vigilantcosmicpenguin, [Focaccia and chapati.jpg](https://commons.wikimedia.org/wiki/File:Focaccia_and_chapati.jpg) — CC0 1.0.
-- **Pollo asado con papas:** Andy Li (subida por Onthewings), [Roasted chicken and french fries - La Petite Plage 2025-03-25.jpg](https://commons.wikimedia.org/wiki/File:Roasted_chicken_and_french_fries_-_La_Petite_Plage_2025-03-25.jpg) — CC0 1.0.
+- **Focaccia:** Kurtkaiser, [Focaccia Bread.jpg](https://commons.wikimedia.org/wiki/File:Focaccia_Bread.jpg) — CC0 1.0.
+- **Pollo asado con papas:** Vauia Rex, [Chicken leg quarter 20260412 145303.jpg](https://commons.wikimedia.org/wiki/File:Chicken_leg_quarter_20260412_145303.jpg) — CC0 1.0.
 - **Ensalada:** Alabama Extension (Janet Guynn), [Cucumber, Tomato and Avocado Salad - 50408999363.jpg](https://commons.wikimedia.org/wiki/File:Cucumber,_Tomato_and_Avocado_Salad_-_50408999363.jpg) — CC0 1.0.
-- **Bizcocho de chocolate:** Toa Heftiba, [Chocolate Cake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Chocolate_Cake_(Unsplash).jpg) — CC0 1.0 (publicada en Unsplash antes del cambio de licencia del 5 de junio de 2017).
+- **Bizcocho de chocolate:** Raysonho, [ChocolateCake.jpg](https://commons.wikimedia.org/wiki/File:ChocolateCake.jpg) — CC0 1.0.
 
 **Criterio para futuras incorporaciones:** utilizar únicamente material de dominio público o CC0 cuya ficha de licencia pueda verificarse. No asumir que una imagen es libre por estar publicada en internet ni confundir CC BY, CC BY-SA o licencias comerciales gratuitas con dominio público. Registrar siempre autor, fuente y licencia en este apartado. Los estilos, estructura, textos y componentes visuales propios del sitio son de elaboración original del proyecto.
 
@@ -63,4 +63,6 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - 2026-12-14: Se agregó un selector claro/oscuro en la barra superior. El tema inicial sigue la preferencia del sistema salvo que exista una elección guardada; el cambio manual se conserva en el navegador y actualiza el color de la barra del navegador. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
 - 2026-12-14: Se fijó **Checkpoint 2 — Modo claro y oscuro** tras verificar que el despliegue correspondiente terminó en estado `live`. Archivos modificados: `README.md`. Estado: [COMPLETADO].
 
-- 2026-12-14: Se renovaron las cuatro fotografías para dar a las tarjetas una presentación gastronómica más atractiva. Las nuevas fichas de Wikimedia Commons se verificaron bajo CC0 1.0; se registraron autores y procedencia. Se amplió el espacio visual de las tarjetas y se ajustó saturación, contraste, iluminación y zoom de hover sin modificar los archivos originales. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar el deploy en Render].
+- 2026-12-14: Se renovaron las fotografías para dar a las tarjetas una presentación gastronómica más atractiva. Las fichas de Wikimedia Commons se verificaron bajo CC0 1.0; se registraron autores y procedencia. Se amplió el espacio visual de las tarjetas y se ajustó saturación, contraste, iluminación y zoom de hover sin modificar los archivos originales. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar el deploy en Render].
+
+- 2026-12-14: Se retiraron fotografías con elementos de texto visibles en el fondo y se eliminaron las etiquetas superpuestas sobre las propias imágenes. Se eligieron fotografías CC0 1.0 revisadas visualmente: focaccia, pollo con papas, ensalada de pepino/tomate/palta y torta de chocolate. Se actualizó la procedencia y autoría de las imágenes. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar el deploy en Render].
