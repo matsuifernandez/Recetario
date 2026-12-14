@@ -20,7 +20,7 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 ## Funcionalidades
 
 - Selector de tema claro/oscuro con preferencia guardada en el navegador y detección inicial del tema del sistema.
-- Fotografías reales en las tarjetas de las cuatro recetas, verificadas bajo CC0 1.0 (dedicación al dominio público), con recorte adaptable y carga diferida.
+- Fotografías gastronómicas de mayor impacto visual en las cuatro tarjetas, con licencia CC0 1.0 verificada, recorte adaptable, color realzado con moderación y carga diferida.
 - Filtros combinables por texto, categoría, tiempo máximo y dificultad.
 - Cuatro fichas completas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra.
 - Ingredientes, pasos, notas técnicas y estimaciones nutricionales.
@@ -31,16 +31,16 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 
 Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Universal Public Domain Dedication**, que las dedica al dominio público. Se verificó la licencia en la ficha individual de cada archivo de Wikimedia Commons:
 
-- **Focaccia:** Kurtkaiser, [Focaccia Bread.jpg](https://commons.wikimedia.org/wiki/File:Focaccia_Bread.jpg) — CC0 1.0.
-- **Pollo asado con papas:** Vauia Rex, [Chicken leg quarter 20260412 145303.jpg](https://commons.wikimedia.org/wiki/File:Chicken_leg_quarter_20260412_145303.jpg) — CC0 1.0.
-- **Ensalada:** Cepalorana, [Regularly take balanced diet.jpg](https://commons.wikimedia.org/wiki/File:Regularly_take_balanced_diet.jpg) — CC0 1.0.
-- **Bizcocho de chocolate:** Raysonho, [ChocolateCake.jpg](https://commons.wikimedia.org/wiki/File:ChocolateCake.jpg) — CC0 1.0.
+- **Focaccia:** Vigilantcosmicpenguin, [Focaccia and chapati.jpg](https://commons.wikimedia.org/wiki/File:Focaccia_and_chapati.jpg) — CC0 1.0.
+- **Pollo asado con papas:** Andy Li (subida por Onthewings), [Roasted chicken and french fries - La Petite Plage 2025-03-25.jpg](https://commons.wikimedia.org/wiki/File:Roasted_chicken_and_french_fries_-_La_Petite_Plage_2025-03-25.jpg) — CC0 1.0.
+- **Ensalada:** Alabama Extension (Janet Guynn), [Cucumber, Tomato and Avocado Salad - 50408999363.jpg](https://commons.wikimedia.org/wiki/File:Cucumber,_Tomato_and_Avocado_Salad_-_50408999363.jpg) — CC0 1.0.
+- **Bizcocho de chocolate:** Toa Heftiba, [Chocolate Cake (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Chocolate_Cake_(Unsplash).jpg) — CC0 1.0 (publicada en Unsplash antes del cambio de licencia del 5 de junio de 2017).
 
 **Criterio para futuras incorporaciones:** utilizar únicamente material de dominio público o CC0 cuya ficha de licencia pueda verificarse. No asumir que una imagen es libre por estar publicada en internet ni confundir CC BY, CC BY-SA o licencias comerciales gratuitas con dominio público. Registrar siempre autor, fuente y licencia en este apartado. Los estilos, estructura, textos y componentes visuales propios del sitio son de elaboración original del proyecto.
 
 ## Archivos
 
-- `index.html`: aplicación completa responsive con estilos y lógica en el mismo archivo; incluye fotografías CC0 alojadas en Wikimedia Commons.
+- `index.html`: aplicación completa responsive con estilos y lógica en el mismo archivo; incluye fotografías CC0 alojadas en Wikimedia Commons, con autoría y procedencia documentadas.
 - `render.yaml`: configuración de despliegue como sitio estático en Render.
 
 ## Estado
@@ -62,3 +62,5 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - 2026-12-14: Se fijó **Checkpoint 1 — Primera publicación operativa** tras verificar que el deploy del commit `395289590a5f606ecde0be2cc624dec918469bc7` terminó en estado `live`. Archivos modificados: `README.md`. Estado: [COMPLETADO].
 - 2026-12-14: Se agregó un selector claro/oscuro en la barra superior. El tema inicial sigue la preferencia del sistema salvo que exista una elección guardada; el cambio manual se conserva en el navegador y actualiza el color de la barra del navegador. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
 - 2026-12-14: Se fijó **Checkpoint 2 — Modo claro y oscuro** tras verificar que el despliegue correspondiente terminó en estado `live`. Archivos modificados: `README.md`. Estado: [COMPLETADO].
+
+- 2026-12-14: Se renovaron las cuatro fotografías para dar a las tarjetas una presentación gastronómica más atractiva. Las nuevas fichas de Wikimedia Commons se verificaron bajo CC0 1.0; se registraron autores y procedencia. Se amplió el espacio visual de las tarjetas y se ajustó saturación, contraste, iluminación y zoom de hover sin modificar los archivos originales. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar el deploy en Render].
