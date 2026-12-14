@@ -34,6 +34,11 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 
 [COMPLETADO] Aplicación creada y publicada en Render. Blueprint sincronizado correctamente; servicio Static Site activo con último deploy en estado `live`.
 
+## Checkpoints
+
+- **Checkpoint 1 — Primera publicación operativa:** Blueprint conectado a GitHub, sincronización automática activa y servicio publicado en Render. Deploy validado como `live` para el commit `395289590a5f606ecde0be2cc624dec918469bc7`. Fecha: 2026-12-14.
+
 ## Bitácora
 
 - 2026-12-14: Se confirmó Blueprint `Recetario` (rama `main`, archivo `render.yaml`, autoSync habilitado), sincronización `in_sync` y servicio `recetario-sin-gluten` con último despliegue `live`. URL pública: https://recetario-sin-gluten.onrender.com. No se modificó código de la aplicación; solo se actualizó este README para registrar el despliegue validado. Estado: [COMPLETADO].
+- 2026-12-14: Se fijó **Checkpoint 1 — Primera publicación operativa** tras verificar que el deploy del commit `395289590a5f606ecde0be2cc624dec918469bc7` terminó en estado `live`. Archivos modificados: `README.md`. Estado: [COMPLETADO].
