@@ -20,6 +20,7 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 ## Funcionalidades
 
 - Selector de tema claro/oscuro con preferencia guardada en el navegador y detección inicial del tema del sistema.
+- Fotografías reales en las tarjetas de las cuatro recetas, con recorte adaptable y carga diferida.
 - Filtros combinables por texto, categoría, tiempo máximo y dificultad.
 - Cuatro fichas completas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra.
 - Ingredientes, pasos, notas técnicas y estimaciones nutricionales.
@@ -28,7 +29,7 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 
 ## Archivos
 
-- `index.html`: aplicación completa responsive con estilos y lógica en el mismo archivo.
+- `index.html`: aplicación completa responsive con estilos y lógica en el mismo archivo; incluye fotografías remotas de las recetas.
 - `render.yaml`: configuración de despliegue como sitio estático en Render.
 
 ## Estado
@@ -41,6 +42,8 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 - **Checkpoint 2 — Modo claro y oscuro:** Selector de tema integrado en la barra superior, preferencia manual persistida en el navegador y detección inicial del tema del sistema. Implementación en `index.html` y documentación en `README.md`. Deploy validado como `live` para el commit `60fc3518db41957d24b99a089ff2ab3419a42a56`. Fecha: 2026-12-14.
 
 ## Bitácora
+
+- 2026-12-14: Se incorporaron fotografías reales en las tarjetas de focaccia, pollo al limón, ensalada de quinoa y bizcochuelo. Las imágenes usan `object-fit: cover`, texto alternativo y carga diferida para adaptarse a móvil y escritorio. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
 
 - 2026-12-14: Se confirmó Blueprint `Recetario` (rama `main`, archivo `render.yaml`, autoSync habilitado), sincronización `in_sync` y servicio `recetario-sin-gluten` con último despliegue `live`. URL pública: https://recetario-sin-gluten.onrender.com. No se modificó código de la aplicación; solo se actualizó este README para registrar el despliegue validado. Estado: [COMPLETADO].
 - 2026-12-14: Se fijó **Checkpoint 1 — Primera publicación operativa** tras verificar que el deploy del commit `395289590a5f606ecde0be2cc624dec918469bc7` terminó en estado `live`. Archivos modificados: `README.md`. Estado: [COMPLETADO].
