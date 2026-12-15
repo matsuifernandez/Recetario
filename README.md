@@ -24,7 +24,7 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 - Filtros combinables por texto, categoría, tiempo máximo y dificultad.
 - Cuatro fichas completas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra.
 - Ingredientes, pasos, notas técnicas y estimaciones nutricionales.
-- Datos de tiempo, dificultad y rendimiento en cada ficha presentados en cuadros individuales verde oliva con texto blanco.
+- Datos de tiempo, dificultad y rendimiento en cada ficha presentados en tres recuadros verde oliva alineados en una sola fila, con icono, valor y etiqueta diferenciados; diseño aplicado a las cuatro recetas.
 - Copiar recetas e imprimir fichas.
 - Cinco apartados técnicos: harinas y almidones, hidratación, ligantes, fermentación/horno y seguridad alimentaria.
 
@@ -58,6 +58,8 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - **Checkpoint 4 — Nota técnica de focaccia en cursiva:** En la ficha completa de «Focaccia sin gluten», solo el texto de la nota técnica usa letra cursiva; el título de la nota, la información nutricional y los controles mantienen letra normal. El resto de las recetas no cambia. Deploy validado como `live` para el commit de aplicación `bf72edd3281ffdaac5449a327310cac8ea83ffaa` y documentación `5ec8cd17446ae7bf1c388f8062c261e986d77fc5`. Fecha: 2026-12-14.
 
 ## Bitácora
+
+- 2026-12-15: Se aplicó la opción 1 a las fichas de las cuatro recetas: tres recuadros verde oliva en una sola fila, cada uno con icono, valor y etiqueta para tiempo, dificultad y rendimiento. En móvil se conserva la fila de tres recuadros con tipografía compacta. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO: código registrado en el commit de aplicación `b22bc8b363e55b63d6ea938cf389366b95556cde`; pendiente validar el deploy en Render].
 
 - 2026-12-15: Se retiró la cursiva del subtítulo situado debajo del título de cada ficha completa y se aplicó el verde oscuro de texto usado en la nota técnica, mediante el color adaptativo del tema (`--ink`). Se conservan las descripciones de las tarjetas y el resto de la ficha. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO: cambio de aplicación registrado en el commit `580f857c8919d4b4e3585bc0b28d0e2297c5e0d1`; pendiente validar el deploy en Render].
 
