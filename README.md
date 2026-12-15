@@ -59,6 +59,8 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Bitácora
 
+- 2026-12-15: Se corrigió el selector CSS de los recuadros I2 para que el formato se aplique solo a cada tarjeta exterior y no al icono interior. Así se evita que los iconos hereden el fondo, el alto y el espaciado de una tarjeta, manteniendo tres recuadros compactos en línea en las cuatro fichas. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: cambio registrado en el commit `5dc4f3d7b3f5a97bdc3a17502a875cd7baa5ae2d`; validar deploy en Render].
+
 - 2026-12-15: Se aplicó la opción 1 a las fichas de las cuatro recetas: tres recuadros verde oliva en una sola fila, cada uno con icono, valor y etiqueta para tiempo, dificultad y rendimiento. En móvil se conserva la fila de tres recuadros con tipografía compacta. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO: código registrado en el commit de aplicación `b22bc8b363e55b63d6ea938cf389366b95556cde`; pendiente validar el deploy en Render].
 
 - 2026-12-15: Se retiró la cursiva del subtítulo situado debajo del título de cada ficha completa y se aplicó el verde oscuro de texto usado en la nota técnica, mediante el color adaptativo del tema (`--ink`). Se conservan las descripciones de las tarjetas y el resto de la ficha. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO: cambio de aplicación registrado en el commit `580f857c8919d4b4e3585bc0b28d0e2297c5e0d1`; pendiente validar el deploy en Render].
