@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f7f5ef"><meta name="description" content="Recetario sin gluten: recetas probadas, técnicas, filtros y fichas imprimibles.">
+<script>
+// Al recargar, iniciar siempre desde el comienzo y evitar la restauración de scroll del navegador.
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+window.addEventListener("pageshow", () => {
+  const navigation = performance.getEntriesByType("navigation")[0];
+  if (navigation && navigation.type === "reload") {
+    document.documentElement.style.scrollBehavior = "auto";
+    window.scrollTo(0, 0);
+  }
+});
+</script>
 <title>Recetario · Sin gluten avanzado</title>
 <style>
 :root{color-scheme:light;--ink:#202b25;--muted:#68736b;--paper:#f7f5ef;--card:#fffefa;--line:#e4e3d9;--green:#315b45;--lime:#dce9cf;--ingredient-ink:#526c48;--orange:#c46d45;--shadow:0 18px 48px #26382a12}
