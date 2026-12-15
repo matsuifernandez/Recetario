@@ -46,10 +46,11 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[PENDIENTE: Se añadió el reinicio de la posición de desplazamiento al inicio al actualizar la página; commit de aplicación 9742536bb394b6ef47336fe25e369bd1a686232f en proceso de despliegue/validación en Render].
+[COMPLETADO: Checkpoint 8 fijado con aprobación del usuario; al recargar la página la vista vuelve al inicio y no restaura la posición anterior. Deploy de aplicación `9742536bb394b6ef47336fe25e369bd1a686232f` y documentación `5a06c30111611e6837023fb73faad8428cf84bb2` validados como `live` en Render].
 
 ## Checkpoints
 
+- **Checkpoint 8 — Reinicio al inicio al actualizar la página:** Se fija el comportamiento que evita restaurar la posición de desplazamiento anterior al recargar. La página comienza desde arriba en cada actualización. Implementación en `index.html`; deploy de aplicación `9742536bb394b6ef47336fe25e369bd1a686232f` y documentación `5a06c30111611e6837023fb73faad8428cf84bb2` validados como `live` en Render. Aprobado por el usuario. Fecha: 2026-12-15.
 - **Checkpoint 7 — Diseño definitivo de metadatos I2:** Se fija la opción 1: tres recuadros verde oliva independientes, alineados en una sola fila en cada una de las cuatro recetas. Cada recuadro presenta icono, valor y etiqueta para tiempo, dificultad y rendimiento. Se conserva la corrección CSS que limita los estilos a la tarjeta exterior para evitar que el icono herede fondo, altura o espaciado. Deploy de aplicación `a72b750130ee89ef3d6d15d0974c2e9d6583c85e` validado como `live` en Render. Aprobado por el usuario. Fecha: 2026-12-15.
 - **Checkpoint 6 — Gorritos terracota en todas las recetas:** Se fija la versión que muestra un pequeño gorrito de cocinero terracota como viñeta de cada ingrediente en las cuatro fichas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra. Se conserva el texto verde oliva y no se modifican los pasos de preparación. Deploy de aplicación `bd0b2d740c9601646ee18c73aa402acaa8e18c06` y actualización documental `8535ff424af14cc98b4dbafe35c473490da8a6b0` validados como `live` en Render. Aprobado por el usuario. Fecha: 2026-12-15.
 - **Checkpoint 5 — Notas técnicas e información nutricional en cursiva:** En las fichas completas de las cuatro recetas, todo el contenido de las notas técnicas y de la información nutricional orientativa se muestra en cursiva; los encabezados y el resto de la ficha conservan su estilo. Deploy de aplicación `6e37078797dd322f7d257db8049b2203c4346b31` validado como `live` en Render. Fecha: 2026-12-14.
@@ -59,6 +60,8 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - **Checkpoint 4 — Nota técnica de focaccia en cursiva:** En la ficha completa de «Focaccia sin gluten», solo el texto de la nota técnica usa letra cursiva; el título de la nota, la información nutricional y los controles mantienen letra normal. El resto de las recetas no cambia. Deploy validado como `live` para el commit de aplicación `bf72edd3281ffdaac5449a327310cac8ea83ffaa` y documentación `5ec8cd17446ae7bf1c388f8062c261e986d77fc5`. Fecha: 2026-12-14.
 
 ## Bitácora
+
+- 2026-12-15: Con aprobación del usuario, se fijó **Checkpoint 8 — Reinicio al inicio al actualizar la página** tras validar como `live` en Render el deploy de aplicación `9742536bb394b6ef47336fe25e369bd1a686232f` y el deploy documental `5a06c30111611e6837023fb73faad8428cf84bb2`. Se registró que cada recarga comienza desde arriba y no restaura la posición anterior. Archivos modificados: `README.md`. Estado: [COMPLETADO].
 
 - 2026-12-15: Se corrigió la posición de desplazamiento al actualizar la página: el navegador deja de restaurar la posición anterior y, cuando la navegación es una recarga, la vista vuelve al inicio. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy de aplicación `9742536bb394b6ef47336fe25e369bd1a686232f` en Render].
 
