@@ -45,7 +45,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[COMPLETADO: muestra cuadrada de color bajo los ingredientes sobre un recuadro de contraste `--lime` y lista de ingredientes en verde oliva (`#526c48` en tema claro y `#a6c6a0` en tema oscuro); deploy de aplicación `448458ee27d90273973cf6779587cddbba058b5e` validado como `live` en Render el 2026-12-15].
+[PENDIENTE: se eliminó la muestra cuadrada de color de las fichas de las cuatro recetas; pendiente validar el deploy de aplicación 1be0c34d590d4ccbad3eec25c65475d59e9b7191 en Render].
 
 ## Checkpoints
 
@@ -96,3 +96,5 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - 2026-12-15: Se colocó la muestra cuadrada de color debajo de los ingredientes sobre un recuadro de fondo contrastante, usando el color suave del tema (`--lime`) como respaldo visual —el mismo tratamiento cromático de las notas técnicas— y conservando el color propio de cada receta. El deploy de aplicación `c425375abe5938655740f4e6c883c84ebef2dbab` quedó validado como `live` en Render. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
 
 - 2026-12-15: Se aplicó verde oliva al texto de todos los ingredientes en las fichas completas; el tono se adapta al tema claro/oscuro y no altera los pasos de preparación ni la muestra cuadrada de color. Deploy de aplicación `448458ee27d90273973cf6779587cddbba058b5e` validado como `live` en Render. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
+
+- 2026-12-15: Se eliminó de las fichas completas de las cuatro recetas la muestra cuadrada de color y su recuadro de contraste situado debajo de los ingredientes. Se conservó el texto de ingredientes en verde oliva. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy de aplicación `1be0c34d590d4ccbad3eec25c65475d59e9b7191` en Render].
