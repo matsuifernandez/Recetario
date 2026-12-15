@@ -45,7 +45,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[PENDIENTE: cursiva aplicada a la información nutricional de todas las fichas completas; validar deploy en Render del commit `c02c28e3d8fc2bf134e969fb1f9f2e500c3c7c14`].
+[PENDIENTE: validar en Render el fondo de contraste de la muestra de color bajo los ingredientes; commit de aplicación `c425375abe5938655740f4e6c883c84ebef2dbab`].
 
 ## Checkpoints
 
@@ -92,3 +92,5 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - 2026-12-14: Se extendió la cursiva a todas las notas técnicas de las cuatro recetas y se mantuvo en toda la información nutricional orientativa. Solo el contenido de ambas notas queda en cursiva; sus encabezados, el resto de la ficha y los controles conservan su estilo. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy `6e37078797dd322f7d257db8049b2203c4346b31` en Render].
 
 - 2026-12-14: Se fijó **Checkpoint 5 — Notas técnicas e información nutricional en cursiva** con aprobación del usuario, tras validar el deploy de aplicación como `live`. Archivos modificados: `README.md`. Estado: [COMPLETADO].
+
+- 2026-12-15: Se colocó la muestra cuadrada de color debajo de los ingredientes sobre un recuadro de fondo contrastante, usando el color suave del tema (`--lime`) como respaldo visual y conservando el color propio de cada receta. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy `c425375abe5938655740f4e6c883c84ebef2dbab` en Render].
