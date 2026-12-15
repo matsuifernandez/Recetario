@@ -45,7 +45,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[PENDIENTE: validar en Render el fondo de contraste de la muestra de color bajo los ingredientes; commit de aplicación `c425375abe5938655740f4e6c883c84ebef2dbab`].
+[COMPLETADO: muestra cuadrada de color bajo los ingredientes sobre un recuadro de contraste `--lime`, coherente con el fondo de las notas técnicas; deploy de aplicación `c425375abe5938655740f4e6c883c84ebef2dbab` validado como `live` en Render el 2026-12-15].
 
 ## Checkpoints
 
@@ -93,4 +93,4 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 - 2026-12-14: Se fijó **Checkpoint 5 — Notas técnicas e información nutricional en cursiva** con aprobación del usuario, tras validar el deploy de aplicación como `live`. Archivos modificados: `README.md`. Estado: [COMPLETADO].
 
-- 2026-12-15: Se colocó la muestra cuadrada de color debajo de los ingredientes sobre un recuadro de fondo contrastante, usando el color suave del tema (`--lime`) como respaldo visual y conservando el color propio de cada receta. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy `c425375abe5938655740f4e6c883c84ebef2dbab` en Render].
+- 2026-12-15: Se colocó la muestra cuadrada de color debajo de los ingredientes sobre un recuadro de fondo contrastante, usando el color suave del tema (`--lime`) como respaldo visual —el mismo tratamiento cromático de las notas técnicas— y conservando el color propio de cada receta. El deploy de aplicación `c425375abe5938655740f4e6c883c84ebef2dbab` quedó validado como `live` en Render. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
