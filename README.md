@@ -45,10 +45,11 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[COMPLETADO: gorritos de cocinero en color terracota como viñetas de todos los ingredientes de las cuatro recetas; deploy de aplicación bd0b2d740c9601646ee18c73aa402acaa8e18c06 validado como live en Render el 2026-12-15].
+[COMPLETADO: Checkpoint 6 fijado con aprobación del usuario; gorritos de cocinero terracota como viñetas de todos los ingredientes de las cuatro recetas. Deploy de aplicación bd0b2d740c9601646ee18c73aa402acaa8e18c06 y actualización documental 8535ff424af14cc98b4dbafe35c473490da8a6b0 validados como live en Render el 2026-12-15].
 
 ## Checkpoints
 
+- **Checkpoint 6 — Gorritos terracota en todas las recetas:** Se fija la versión que muestra un pequeño gorrito de cocinero terracota como viñeta de cada ingrediente en las cuatro fichas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra. Se conserva el texto verde oliva y no se modifican los pasos de preparación. Deploy de aplicación `bd0b2d740c9601646ee18c73aa402acaa8e18c06` y actualización documental `8535ff424af14cc98b4dbafe35c473490da8a6b0` validados como `live` en Render. Aprobado por el usuario. Fecha: 2026-12-15.
 - **Checkpoint 5 — Notas técnicas e información nutricional en cursiva:** En las fichas completas de las cuatro recetas, todo el contenido de las notas técnicas y de la información nutricional orientativa se muestra en cursiva; los encabezados y el resto de la ficha conservan su estilo. Deploy de aplicación `6e37078797dd322f7d257db8049b2203c4346b31` validado como `live` en Render. Fecha: 2026-12-14.
 - **Checkpoint 1 — Primera publicación operativa:** Blueprint conectado a GitHub, sincronización automática activa y servicio publicado en Render. Deploy validado como `live` para el commit `395289590a5f606ecde0be2cc624dec918469bc7`. Fecha: 2026-12-14.
 - **Checkpoint 2 — Modo claro y oscuro:** Selector de tema integrado en la barra superior, preferencia manual persistida en el navegador y detección inicial del tema del sistema. Implementación en `index.html` y documentación en `README.md`. Deploy validado como `live` para el commit `60fc3518db41957d24b99a089ff2ab3419a42a56`. Fecha: 2026-12-14.
@@ -56,6 +57,8 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - **Checkpoint 4 — Nota técnica de focaccia en cursiva:** En la ficha completa de «Focaccia sin gluten», solo el texto de la nota técnica usa letra cursiva; el título de la nota, la información nutricional y los controles mantienen letra normal. El resto de las recetas no cambia. Deploy validado como `live` para el commit de aplicación `bf72edd3281ffdaac5449a327310cac8ea83ffaa` y documentación `5ec8cd17446ae7bf1c388f8062c261e986d77fc5`. Fecha: 2026-12-14.
 
 ## Bitácora
+
+- 2026-12-15: Con aprobación del usuario, se fijó **Checkpoint 6 — Gorritos terracota en todas las recetas**. Se registró la apariencia y alcance del checkpoint en este README; no se modificó el código de la aplicación. Deploy documental `8535ff424af14cc98b4dbafe35c473490da8a6b0` validado como `live` en Render. Archivos modificados: `README.md`. Estado: [COMPLETADO].
 
 - 2026-12-14: Se retiraron las cuatro imágenes de origen/licencia no documentados y se sustituyeron por fotografías de Wikimedia Commons con licencia CC0 1.0 verificada en sus fichas. Se documentaron autoría, fuente y criterio de licencias para futuras incorporaciones. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO].
 
