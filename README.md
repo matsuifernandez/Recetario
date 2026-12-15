@@ -24,6 +24,7 @@ El servicio está publicado en https://recetario-sin-gluten.onrender.com y conec
 - Filtros combinables por texto, categoría, tiempo máximo y dificultad.
 - Cuatro fichas completas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra.
 - Ingredientes, pasos, notas técnicas y estimaciones nutricionales.
+- Datos de tiempo, dificultad y rendimiento en cada ficha presentados en cuadros individuales verde oliva con texto blanco.
 - Copiar recetas e imprimir fichas.
 - Cinco apartados técnicos: harinas y almidones, hidratación, ligantes, fermentación/horno y seguridad alimentaria.
 
