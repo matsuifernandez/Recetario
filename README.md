@@ -45,7 +45,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[PENDIENTE: se incorporaron gorritos de cocinero en color terracota como viñetas de todos los ingredientes de las cuatro recetas; pendiente validar deploy de aplicación bd0b2d740c9601646ee18c73aa402acaa8e18c06 en Render].
+[COMPLETADO: gorritos de cocinero en color terracota como viñetas de todos los ingredientes de las cuatro recetas; deploy de aplicación bd0b2d740c9601646ee18c73aa402acaa8e18c06 validado como live en Render el 2026-12-15].
 
 ## Checkpoints
 
@@ -99,4 +99,4 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 - 2026-12-15: Se eliminó de las fichas completas de las cuatro recetas la muestra cuadrada de color y su recuadro de contraste situado debajo de los ingredientes. Se conservó el texto de ingredientes en verde oliva. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy de aplicación `1be0c34d590d4ccbad3eec25c65475d59e9b7191` en Render].
 
-- 2026-12-15: Se reemplazaron las viñetas convencionales de ingredientes por pequeños iconos de gorrito de cocinero en color terracota en las fichas completas de las cuatro recetas. Se mantuvo el texto de ingredientes en verde oliva y no se modificaron los pasos de preparación. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy de aplicación `bd0b2d740c9601646ee18c73aa402acaa8e18c06` en Render].
+- 2026-12-15: Se reemplazaron las viñetas convencionales de ingredientes por pequeños iconos de gorrito de cocinero en color terracota en las fichas completas de las cuatro recetas. Se mantuvo el texto de ingredientes en verde oliva y no se modificaron los pasos de preparación. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO: deploy de aplicación `bd0b2d740c9601646ee18c73aa402acaa8e18c06` validado como `live` en Render].
