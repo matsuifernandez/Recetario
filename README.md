@@ -46,10 +46,11 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[COMPLETADO: Checkpoint 6 fijado con aprobación del usuario; gorritos de cocinero terracota como viñetas de todos los ingredientes de las cuatro recetas. Deploy de aplicación bd0b2d740c9601646ee18c73aa402acaa8e18c06 y actualización documental 8535ff424af14cc98b4dbafe35c473490da8a6b0 validados como live en Render el 2026-12-15].
+[COMPLETADO: Checkpoint 7 fijado con aprobación del usuario; diseño I2 de tres recuadros verde oliva en una fila, con icono, valor y etiqueta para tiempo, dificultad y rendimiento, aplicado a las cuatro recetas. Corrección visual desplegada como live en Render en el commit de aplicación a72b750130ee89ef3d6d15d0974c2e9d6583c85e; checkpoint documentado en este commit].
 
 ## Checkpoints
 
+- **Checkpoint 7 — Diseño definitivo de metadatos I2:** Se fija la opción 1: tres recuadros verde oliva independientes, alineados en una sola fila en cada una de las cuatro recetas. Cada recuadro presenta icono, valor y etiqueta para tiempo, dificultad y rendimiento. Se conserva la corrección CSS que limita los estilos a la tarjeta exterior para evitar que el icono herede fondo, altura o espaciado. Deploy de aplicación `a72b750130ee89ef3d6d15d0974c2e9d6583c85e` validado como `live` en Render. Aprobado por el usuario. Fecha: 2026-12-15.
 - **Checkpoint 6 — Gorritos terracota en todas las recetas:** Se fija la versión que muestra un pequeño gorrito de cocinero terracota como viñeta de cada ingrediente en las cuatro fichas: focaccia sin gluten, pollo al limón con papas, ensalada tibia de quinoa/palta/garbanzos y bizcochuelo de cacao/almendra. Se conserva el texto verde oliva y no se modifican los pasos de preparación. Deploy de aplicación `bd0b2d740c9601646ee18c73aa402acaa8e18c06` y actualización documental `8535ff424af14cc98b4dbafe35c473490da8a6b0` validados como `live` en Render. Aprobado por el usuario. Fecha: 2026-12-15.
 - **Checkpoint 5 — Notas técnicas e información nutricional en cursiva:** En las fichas completas de las cuatro recetas, todo el contenido de las notas técnicas y de la información nutricional orientativa se muestra en cursiva; los encabezados y el resto de la ficha conservan su estilo. Deploy de aplicación `6e37078797dd322f7d257db8049b2203c4346b31` validado como `live` en Render. Fecha: 2026-12-14.
 - **Checkpoint 1 — Primera publicación operativa:** Blueprint conectado a GitHub, sincronización automática activa y servicio publicado en Render. Deploy validado como `live` para el commit `395289590a5f606ecde0be2cc624dec918469bc7`. Fecha: 2026-12-14.
@@ -58,6 +59,8 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - **Checkpoint 4 — Nota técnica de focaccia en cursiva:** En la ficha completa de «Focaccia sin gluten», solo el texto de la nota técnica usa letra cursiva; el título de la nota, la información nutricional y los controles mantienen letra normal. El resto de las recetas no cambia. Deploy validado como `live` para el commit de aplicación `bf72edd3281ffdaac5449a327310cac8ea83ffaa` y documentación `5ec8cd17446ae7bf1c388f8062c261e986d77fc5`. Fecha: 2026-12-14.
 
 ## Bitácora
+
+- 2026-12-15: Con aprobación del usuario, se fijó **Checkpoint 7 — Diseño definitivo de metadatos I2** tras validar como `live` en Render el deploy de aplicación `a72b750130ee89ef3d6d15d0974c2e9d6583c85e`. Se documentó el diseño de tres recuadros verde oliva en una fila, con icono, valor y etiqueta para tiempo, dificultad y rendimiento en las cuatro recetas. Archivos modificados: `README.md`. Estado: [COMPLETADO].
 
 - 2026-12-15: Se corrigió el selector CSS de los recuadros I2 para que el formato se aplique solo a cada tarjeta exterior y no al icono interior. Así se evita que los iconos hereden el fondo, el alto y el espaciado de una tarjeta, manteniendo tres recuadros compactos en línea en las cuatro fichas. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO: deploy `a72b750130ee89ef3d6d15d0974c2e9d6583c85e` validado como `live` en Render].
 
