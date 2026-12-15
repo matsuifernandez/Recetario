@@ -58,6 +58,8 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Bitácora
 
+- 2026-12-15: Se retiró la cursiva del subtítulo situado debajo del título de cada ficha completa y se aplicó el verde oscuro de texto usado en la nota técnica, mediante el color adaptativo del tema (`--ink`). Se conservan las descripciones de las tarjetas y el resto de la ficha. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO: cambio de aplicación registrado en el commit `580f857c8919d4b4e3585bc0b28d0e2297c5e0d1`; pendiente validar el deploy en Render].
+
 - 2026-12-15: Se aplicó letra cursiva al texto descriptivo que aparece justo debajo del título en cada ficha completa, igual que el contenido de la nota técnica. El cambio afecta únicamente a ese subtítulo; no modifica las descripciones de las tarjetas ni los pasos de preparación. Archivos modificados: `index.html`, `README.md`. Estado: [COMPLETADO: cambio de aplicación registrado en el commit `9a35ef3f81193824709f51611cd7a88441572658`; pendiente validar el deploy en Render].
 
 - 2026-12-15: Con aprobación del usuario, se fijó **Checkpoint 6 — Gorritos terracota en todas las recetas**. Se registró la apariencia y alcance del checkpoint en este README; no se modificó el código de la aplicación. Deploy documental `8535ff424af14cc98b4dbafe35c473490da8a6b0` validado como `live` en Render. Archivos modificados: `README.md`. Estado: [COMPLETADO].
