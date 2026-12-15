@@ -46,7 +46,7 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 
 ## Estado
 
-[COMPLETADO: Checkpoint 7 fijado con aprobación del usuario; diseño I2 de tres recuadros verde oliva en una fila, con icono, valor y etiqueta para tiempo, dificultad y rendimiento, aplicado a las cuatro recetas. Corrección visual desplegada como live en Render en el commit de aplicación a72b750130ee89ef3d6d15d0974c2e9d6583c85e; checkpoint documentado en este commit].
+[PENDIENTE: Se añadió el reinicio de la posición de desplazamiento al inicio al actualizar la página; commit de aplicación 9742536bb394b6ef47336fe25e369bd1a686232f en proceso de despliegue/validación en Render].
 
 ## Checkpoints
 
@@ -59,6 +59,8 @@ Todas las fotografías incorporadas al sitio están publicadas bajo **CC0 1.0 Un
 - **Checkpoint 4 — Nota técnica de focaccia en cursiva:** En la ficha completa de «Focaccia sin gluten», solo el texto de la nota técnica usa letra cursiva; el título de la nota, la información nutricional y los controles mantienen letra normal. El resto de las recetas no cambia. Deploy validado como `live` para el commit de aplicación `bf72edd3281ffdaac5449a327310cac8ea83ffaa` y documentación `5ec8cd17446ae7bf1c388f8062c261e986d77fc5`. Fecha: 2026-12-14.
 
 ## Bitácora
+
+- 2026-12-15: Se corrigió la posición de desplazamiento al actualizar la página: el navegador deja de restaurar la posición anterior y, cuando la navegación es una recarga, la vista vuelve al inicio. Archivos modificados: `index.html`, `README.md`. Estado: [PENDIENTE: validar deploy de aplicación `9742536bb394b6ef47336fe25e369bd1a686232f` en Render].
 
 - 2026-12-15: Con aprobación del usuario, se fijó **Checkpoint 7 — Diseño definitivo de metadatos I2** tras validar como `live` en Render el deploy de aplicación `a72b750130ee89ef3d6d15d0974c2e9d6583c85e`. Se documentó el diseño de tres recuadros verde oliva en una fila, con icono, valor y etiqueta para tiempo, dificultad y rendimiento en las cuatro recetas. Archivos modificados: `README.md`. Estado: [COMPLETADO].
 
